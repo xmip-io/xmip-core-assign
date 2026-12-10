@@ -11,3 +11,4 @@ context = { workspace = true }
 xcore = { workspace = true }
 
 [lints]
+workspace = true
